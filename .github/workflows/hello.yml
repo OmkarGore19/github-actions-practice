@@ -1,0 +1,15 @@
+#workflow
+#name and on key 
+name: Hello
+on:
+  workflow_dispatch:
+    
+#jobs
+#steps
+#actions
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: this is the workflow for saying hello to everyone
+        run: echo "HELLO ALL FROM GITHUB ACTIONS"
